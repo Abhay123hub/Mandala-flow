@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_primary">#FF8ED1A0</color>
+    <color name="bg_gradient_end">#FF5AB878</color>
+    <color name="accent_green">#FF4ECB71</color>
+    <color name="text_dark">#FF2D3B39</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>

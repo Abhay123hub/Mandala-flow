@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mandala Flow</string>
+    <string name="coloring_book">Coloring Book</string>
+    <string name="drawing">Drawing</string>
+    <string name="pick_a_color">Pick a Color</string>
+    <string name="presets">Presets</string>
+    <string name="recent">Recent</string>
+    <string name="brightness">Brightness</string>
+    <string name="select">Select</string>
+    <string name="symmetry">Symmetry</string>
+    <string name="freeform">Freeform</string>
+    <string name="symmetry_lines">Symmetry lines</string>
+    <string name="line_width">Line width</string>
+    <string name="opacity">Opacity</string>
+    <string name="smoothing">Smoothing</string>
+    <string name="saved_to_gallery">Saved to Gallery!</string>
+    <string name="drawing_saved">Drawing saved!</string>
+    <string name="save_failed">Save failed</string>
+</resources>

@@ -1,0 +1,27 @@
+# ===== GRADLE =====
+.gradle/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# ===== ANDROID STUDIO IDE =====
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# ===== LOCAL CONFIG (machine-specific, contains SDK path) =====
+local.properties
+
+# ===== SIGNING KEYS — NEVER COMMIT =====
+*.keystore
+*.jks
+
+# ===== BUILD OUTPUTS =====
+*.apk
+*.aab
+*.ap_
+
+# ===== OS FILES =====
+.DS_Store
+Thumbs.db
+desktop.ini
